@@ -1,0 +1,77 @@
+# =========================
+# Node.js
+# =========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.test
+.env.local
+.env.development
+.env.production
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# Client (Vite / React)
+# =========================
+client/dist/
+client/node_modules/
+client/.vite/
+client/.env
+client/.env.local
+client/.env.development
+client/.env.production
+client/.env.test
+
+# =========================
+# Server (Express / TypeScript)
+# =========================
+server/dist/
+server/node_modules/
+server/.env
+server/.env.test
+server/tsconfig.tsbuildinfo
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+/.pnp
+.pnp.js
+
+# =========================
+# Testing / Coverage
+# =========================
+/coverage
+
+# =========================
+# Production
+# =========================
+/build
